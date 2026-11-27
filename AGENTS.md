@@ -11,6 +11,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - 主项目： 即 `main` 目录内的项目。是一个基于 `pure-admin` 模板的仓库。也被称呼为`本项目`。
 - 原项目： 即 `origin` 目录内的项目。也被称呼为`旧项目`。
 - `报告地址`： 即 `main\src\docs\reports` 目录。全部的报告文件都应该存放到这个目录内。
+- `侧边栏类型`： 用于区分不同类型的侧边栏菜单，包括：
+  - `wmsBusinessPage`（主业务侧边栏）：显示从 origin 项目迁移的业务页面
+  - `pureAdminExamplePage`（案例侧边栏）：显示 pure-admin 框架的示例页面
+- `pure-admin 路由`： Pure-Admin 框架原生提供的示例和功能路由，存放在 `main/src/router/modules/pure-admin/` 目录。
+- `business 路由`： 从旧项目迁移过来的业务路由，存放在 `main/src/router/modules/business/` 目录。
+- `主业务侧边栏`： 显示 WMS 业务页面的侧边栏，对应 `business` 路由（`sidebarType: wmsBusinessPage`）。
+- `案例侧边栏`： 显示 Pure-Admin 示例页面的侧边栏，对应 `pure-admin` 路由（`sidebarType: pureAdminExamplePage`）。
 
 ## 3. 代码/编码格式要求
 
@@ -386,3 +393,245 @@ pnpm up-taze
 - pure-admin 文档 ： https://pure-admin.cn/
 - pure-admin 文档仓库 ： https://github.com/pure-admin/pure-admin-doc
 - pure-admin 注册路由 ： `https://github.com/pure-admin/pure-admin-doc/blob/master/docs/01.指南/01.指南/07.路由和菜单.md`
+
+## 14. 路由与侧边栏管理
+
+### 14.1 路由分类
+
+项目路由分为两类，存放在不同目录：
+
+- **pure-admin 路由**: `main/src/router/modules/pure-admin/` - 框架示例路由
+- **business 路由**: `main/src/router/modules/business/` - 业务路由
+
+### 14.2 侧边栏类型
+
+通过 `meta.sidebarType` 字段区分侧边栏类型：
+
+|     类型     |           值           |         说明         |
+| :----------: | :--------------------: | :------------------: |
+| 主业务侧边栏 |   `wmsBusinessPage`    | WMS 业务页面（默认） |
+|  案例侧边栏  | `pureAdminExamplePage` | Pure-Admin 示例页面  |
+
+### 14.3 路由归属规则
+
+**约定式配置（默认）**：
+
+- `business` 目录的路由 → `wmsBusinessPage`
+- `pure-admin` 目录的路由 → `pureAdminExamplePage`
+
+**显式配置（优先级更高）**：
+
+```typescript
+{
+  path: "/example",
+  meta: {
+    title: "示例",
+    sidebarType: "pureAdminExamplePage" // 显式指定
+  }
+}
+```
+
+### 14.4 侧边栏切换
+
+使用 `useSidebarType` 组合式 API 切换侧边栏：
+
+```typescript
+import { useSidebarType } from "@/composables/use-sidebar-type";
+
+const { switchSidebarType } = useSidebarType();
+
+// 切换到主业务侧边栏
+switchSidebarType("wmsBusinessPage");
+
+// 切换到案例侧边栏
+switchSidebarType("pureAdminExamplePage");
+```
+
+详细文档：`main/src/composables/use-sidebar-type/index.md`
+
+## 14. 路由管理规范
+
+### 14.1 路由目录结构
+
+项目采用分层路由管理方案，将路由文件按来源分为两类：
+
+```plain
+main/src/router/modules/
+├── pure-admin/          # Pure-Admin 框架原生路由
+│   ├── home.ts
+│   ├── components.ts
+│   ├── table.ts
+│   ├── form.ts
+│   ├── remaining.ts     # 特殊路由（不参与菜单）
+│   └── ...
+└── business/            # 业务路由（从旧项目迁移）
+    ├── base-config.ts   # 基础配置模块
+    ├── base-data.ts     # 基础数据模块
+    ├── billing.ts       # 计费配置模块
+    ├── daily-check.ts   # 日常检查模块
+    ├── inventory.ts     # 库存管理模块
+    ├── message.ts       # 消息中间件模块
+    ├── personnel.ts     # 人员配置模块
+    ├── purchase.ts      # 采购管理模块
+    ├── region.ts        # 区域配置模块
+    └── system.ts        # 系统管理模块
+```
+
+### 14.2 路由分类说明
+
+#### 14.2.1 Pure-Admin 路由
+
+- **定义**：Pure-Admin 框架原生提供的示例和功能路由
+- **存放位置**：`main/src/router/modules/pure-admin/`
+- **用途**：
+  - 框架功能演示
+  - 开发参考示例
+  - 通用功能组件
+- **特点**：
+  - 由 Pure-Admin 框架维护
+  - 可根据需要启用或禁用
+  - 不涉及具体业务逻辑
+
+#### 14.2.2 Business 路由
+
+- **定义**：从旧项目迁移过来的业务路由
+- **存放位置**：`main/src/router/modules/business/`
+- **用途**：
+  - 实际业务功能
+  - WMS 系统核心模块
+  - 生产环境使用
+- **特点**：
+  - 从 origin 项目迁移而来
+  - 包含完整的业务逻辑
+  - 需要持续维护和更新
+
+### 14.3 路由加载机制
+
+路由入口文件 `main/src/router/index.ts` 会自动加载两类路由：
+
+```typescript
+/** 导入 Pure-Admin 原生路由 */
+const pureAdminModules: Record<string, any> = import.meta.glob(
+	["./modules/pure-admin/**/*.ts", "!./modules/pure-admin/**/remaining.ts"],
+	{ eager: true },
+);
+
+/** 导入业务路由（从旧项目迁移） */
+const businessModules: Record<string, any> = import.meta.glob(["./modules/business/**/*.ts"], { eager: true });
+
+/** 合并所有路由模块 */
+const modules: Record<string, any> = {
+	...pureAdminModules,
+	...businessModules,
+};
+```
+
+### 14.4 新增路由规范
+
+#### 14.4.1 新增 Pure-Admin 路由
+
+如果需要添加 Pure-Admin 框架的示例或功能路由：
+
+1. 在 `main/src/router/modules/pure-admin/` 目录下创建路由文件
+2. 遵循 Pure-Admin 路由配置规范
+3. 文件会被自动加载，无需手动引入
+
+#### 14.4.2 新增 Business 路由
+
+如果需要添加新的业务模块路由：
+
+1. 在 `main/src/router/modules/business/` 目录下创建路由文件
+2. 使用 Pure-Admin 标准路由配置格式
+3. 配置路由元信息（title、icon、rank 等）
+4. 文件会被自动加载，无需手动引入
+
+**示例**：
+
+```typescript
+import { $t } from "@/plugins/i18n";
+
+const Layout = () => import("@/layout/index.vue");
+
+/** 业务模块路由 */
+const moduleRouter: RouteConfigsTable = {
+	path: "/module",
+	name: "Module",
+	component: Layout,
+	redirect: "/module/page1",
+	meta: {
+		title: $t("menus.module"),
+		icon: "ep:menu",
+		rank: 10,
+	},
+	children: [
+		{
+			path: "/module/page1",
+			name: "ModulePage1",
+			component: () => import("@/pages/module/page1/index.vue"),
+			meta: {
+				title: $t("menus.page1"),
+				showLink: true,
+			},
+		},
+	],
+};
+
+export default moduleRouter;
+```
+
+### 14.5 路由维护注意事项
+
+1. **不要混淆两类路由**：Pure-Admin 路由和 Business 路由应严格分开存放
+2. **保持目录整洁**：不要在 `modules` 根目录直接创建路由文件
+3. **遵循命名规范**：路由文件名使用 kebab-case 格式
+4. **及时更新文档**：新增业务模块时，同步更新相关文档
+
+### 14.6 RouteConfigsTable 类型使用规范
+
+`RouteConfigsTable` 是 Pure-Admin 框架定义的全局类型，用于路由配置。
+
+**重要规则**：
+
+1. **不要手动导入**：`RouteConfigsTable` 是全局类型，无需使用 `import` 语句导入
+2. **直接使用**：在路由文件中可以直接使用该类型，TypeScript 会自动识别
+
+**错误写法**：
+
+```typescript
+// ❌ 错误：不应该手动导入全局类型
+import type { RouteConfigsTable } from "@/types/global";
+import type { RouteConfigsTable } from "@/types/router";
+
+const router: RouteConfigsTable = {
+	// ...
+};
+```
+
+**正确写法**：
+
+```typescript
+// ✅ 正确：直接使用全局类型，无需导入
+import { $t } from "@/plugins/i18n";
+
+const Layout = () => import("@/layout/index.vue");
+
+const router: RouteConfigsTable = {
+	path: "/example",
+	name: "Example",
+	component: Layout,
+	meta: {
+		title: $t("menus.example"),
+		icon: "ep:menu",
+		rank: 10,
+	},
+	children: [],
+};
+
+export default router;
+```
+
+**类型定义位置**：
+
+- `RouteConfigsTable` 类型定义在 `main/types/router.d.ts` 文件中
+- 该文件通过 TypeScript 的全局声明机制，使类型在整个项目中可用
+- 无需在每个使用的文件中重复导入

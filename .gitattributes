@@ -28,3 +28,9 @@
 *.docx binary
 *.xlsx binary
 *.pptx binary
+*.webp binary
+*.bmp binary
+*.woff2 binary
+*.otf binary
+*.tar binary
+*.wasm binary

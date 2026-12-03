@@ -30,7 +30,7 @@ allowBuilds:
   core-js-pure: true
   es5-ext: true
   esbuild: true
-  simple-git-hooks: true
+  simple-git-hooks: false
   typeit: true
   vue-demi: true
 

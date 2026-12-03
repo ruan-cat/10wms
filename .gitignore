@@ -43,8 +43,7 @@ components-*.ts
 # 我们自动生成工作区文件 所以不提交到仓库内
 *.code-workspace
 
-# 忽略自动生成的依赖锁文件 不提供包管理器的依赖锁文件
-pnpm-lock.yaml
+# npm 锁文件仍不入库。pnpm-lock.yaml 必须提交，云端格式化工作流靠它做 pnpm 缓存和冻结安装。
 package-lock.json
 
 # 忽略自动生成vercel部署配置文件

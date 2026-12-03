@@ -43,12 +43,20 @@ jobs:
         shell: bash
         run: |
           test -f package.json || { echo "缺少 package.json，无法识别 Node.js 项目。"; exit 1; }
-          test -f pnpm-lock.yaml || { echo "缺少 pnpm-lock.yaml；请先提交锁文件，或经维护者审查后修改安装策略。"; exit 1; }
           grep -Eq '"packageManager"[[:space:]]*:[[:space:]]*"pnpm@' package.json || { echo "package.json#packageManager 必须声明 pnpm@版本，才能保证可复现的独立工作流。"; exit 1; }
+          if [ ! -f pnpm-lock.yaml ]; then
+            echo "本仓库 .gitignore 忽略了 pnpm-lock.yaml，安装不使用 --frozen-lockfile。"
+          fi
 
       # 依赖必须在已检出的 PR head 上安装，不能复用 sxzz action 内部 checkout 的 merge 提交状态。
-      - name: 安装锁定依赖
-        run: pnpm install --frozen-lockfile
+      - name: 安装依赖
+        shell: bash
+        run: |
+          if [ -f pnpm-lock.yaml ]; then
+            pnpm install --frozen-lockfile
+          else
+            pnpm install
+          fi
 
       - name: 仅格式化 PR 修改文件
         env:

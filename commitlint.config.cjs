@@ -48,6 +48,7 @@ const userScopes = [
 
 module.exports = require("@ruan-cat/commitlint-config").getUserConfig({
 	userScopes,
+	skillScopes: true,
 	config: {
 		isPrintScopes: false,
 	},

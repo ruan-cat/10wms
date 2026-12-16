@@ -14,7 +14,7 @@ export default {
 	 */
 	"pre-commit": "pnpm exec lint-staged",
 	// 仅当项目已有有效 commitlint 配置时启用：
-	// "commit-msg": "pnpm exec commitlint --edit ${1}",
+	"commit-msg": "pnpm exec commitlint --edit ${1}",
 
 	/**
 	 * [可选，默认关闭] post-commit：只恢复本次提交里「内容相同、仅行尾不同」的文件。

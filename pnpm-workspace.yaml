@@ -43,3 +43,6 @@ linkWorkspacePackages: deep
 publicHoistPattern:
   - "*vue*"
 ignoreWorkspaceRootCheck: true
+
+minimumReleaseAgeExclude:
+  - "@ruan-cat/commitlint-config@5.2.1"

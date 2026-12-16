@@ -3,6 +3,9 @@
 	"version": "0.6.0",
 	"type": "module",
 	"description": "01星球大项目-10WMS项目。这里是WMS系统后台前端代码。",
+	"engines": {
+		"node": ">=24.24.0"
+	},
 	"scripts": {
 		"dev": "turbo vite:dev",
 		"build": "turbo do-build",

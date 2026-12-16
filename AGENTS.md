@@ -1,6 +1,6 @@
 # 阮喵喵 10wms
 
-本仓用 pnpm workspace 和 Turbo 将原 WMS 后台迁移到 Vue 3、Element Plus 和 Pure-Admin。Node.js 要求 `>=22.14.0`，pnpm 版本以根 [package.json](package.json) 的 `packageManager` 为准。
+本仓用 pnpm workspace 和 Turbo 将原 WMS 后台迁移到 Vue 3、Element Plus 和 Pure-Admin。Node.js 要求 `>=24.24.0`，pnpm 版本以根 [package.json](package.json) 的 `packageManager` 为准。
 
 - [main](main/) 是主项目和迁移目标，基于 Pure-Admin。`本项目` 在迁移语境中也指主项目。
 - [origin](origin/) 是原项目或旧项目，用于核对原 WMS 行为。`origin/` 表示目录，Git 的 `origin` 表示远端。

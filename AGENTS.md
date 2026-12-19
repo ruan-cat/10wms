@@ -8,7 +8,7 @@
 
 ## 常用命令
 
-- 根目录安装 `pnpm install`，构建主项目和旧项目 `pnpm build`，测试 `pnpm test` 启动 Vitest UI（端口 4000），格式化 `pnpm format`。
+- 根目录安装 `pnpm install`，构建主项目和旧项目 `pnpm build`，测试 `pnpm test` 启动 Vitest UI（端口 4000），格式化 `pnpm format`（先 `rumdl` MD089，再 Oxfmt）。保存时由工作区 Oxc 格式化，Markdown 另由 rumdl 补中英文和数字间距。
 - 主项目用 `pnpm -C main serve` 开发，`pnpm -C main build` 构建，`pnpm -C main lint` 检查并修复，`pnpm -C main typecheck` 检查类型。
 - 原项目用 `pnpm -C origin dev` 开发，`pnpm -C origin build` 构建，`pnpm -C origin test` 测试。根目录 `pnpm build:docs` 构建原项目文档。
 - `pnpm deploy-vercel` 有云端副作用，执行前须有本次目标和部署操作的授权。

@@ -1,8 +1,33 @@
 {
 	"name": "@ruan-cat-10wms/main",
-	"description": "基于vue-pure-admin的10WMS项目主应用",
 	"version": "6.0.0",
 	"private": true,
+	"description": "基于vue-pure-admin的10WMS项目主应用",
+	"keywords": [
+		"element-plus",
+		"esm",
+		"pinia",
+		"pure-admin",
+		"tailwindcss",
+		"typescript",
+		"vite",
+		"vue-pure-admin",
+		"vue3"
+	],
+	"homepage": "https://github.com/pure-admin/vue-pure-admin",
+	"bugs": {
+		"url": "https://github.com/pure-admin/vue-pure-admin/issues"
+	},
+	"license": "MIT",
+	"author": {
+		"name": "ruan-cat",
+		"email": "1219043956@qq.com",
+		"url": "https://github.com/ruan-cat"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/pure-admin/vue-pure-admin.git"
+	},
 	"type": "module",
 	"scripts": {
 		"vite:dev": "NODE_OPTIONS=--max-old-space-size=4096 vite --configLoader runner",
@@ -18,42 +43,13 @@
 		"svgo": "svgo -f . -r",
 		"clean:cache": "rimraf .eslintcache && rimraf pnpm-lock.yaml && rimraf node_modules && pnpm store prune && pnpm install",
 		"lint:eslint": "eslint --cache --max-warnings 0  \"{src,mock,build}/**/*.{vue,js,ts,tsx}\" --fix",
-		"lint:prettier": "prettier --experimental-cli --config=../prettier.config.js --write \"src/**/*.{js,ts,json,tsx,css,scss,vue,html,md}\"",
+		"lint:format": "pnpm -w exec rumdl fmt --no-cache -- ./main && pnpm -w exec oxfmt --write ./main",
 		"lint:stylelint": "stylelint --cache --fix \"**/*.{html,vue,css,scss}\" --cache-location node_modules/.cache/stylelint/",
-		"lint": "pnpm lint:eslint && pnpm lint:prettier && pnpm lint:stylelint",
+		"lint": "pnpm lint:eslint && pnpm lint:format && pnpm lint:stylelint",
 		"prepare": "husky",
 		"preinstall": "npx only-allow pnpm",
-		"format": "pnpm lint:prettier",
+		"format": "pnpm lint:format",
 		"notuse-up-ruan-cat": "pnpm up '@ruan-cat/*@latest'"
-	},
-	"keywords": [
-		"vue-pure-admin",
-		"element-plus",
-		"tailwindcss",
-		"pure-admin",
-		"typescript",
-		"pinia",
-		"vue3",
-		"vite",
-		"esm"
-	],
-	"engines": {
-		"node": ">=24.24.0",
-		"pnpm": ">=10.16.1"
-	},
-	"homepage": "https://github.com/pure-admin/vue-pure-admin",
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/pure-admin/vue-pure-admin.git"
-	},
-	"bugs": {
-		"url": "https://github.com/pure-admin/vue-pure-admin/issues"
-	},
-	"license": "MIT",
-	"author": {
-		"name": "ruan-cat",
-		"email": "1219043956@qq.com",
-		"url": "https://github.com/ruan-cat"
 	},
 	"dependencies": {
 		"@amap/amap-jsapi-loader": "^1.0.1",
@@ -155,7 +151,6 @@
 		"dagre": "^0.8.5",
 		"eslint": "^9.39.2",
 		"eslint-config-prettier": "^10.1.8",
-		"eslint-plugin-prettier": "^5.5.4",
 		"eslint-plugin-vue": "^10.6.2",
 		"gradient-string": "^3.0.0",
 		"husky": "^9.1.7",
@@ -164,7 +159,6 @@
 		"postcss-html": "^1.8.0",
 		"postcss-load-config": "^6.0.1",
 		"postcss-scss": "^4.0.9",
-		"prettier": "^3.7.4",
 		"rimraf": "^6.1.2",
 		"rollup-plugin-visualizer": "^5.14.0",
 		"sass": "^1.97.1",
@@ -172,7 +166,6 @@
 		"stylelint-config-recess-order": "^6.1.0",
 		"stylelint-config-recommended-vue": "^1.6.1",
 		"stylelint-config-standard-scss": "^14.0.0",
-		"stylelint-prettier": "^5.0.3",
 		"svgo": "^3.3.2",
 		"tailwindcss": "^4.1.18",
 		"type-plus": "^7.6.2",
@@ -192,5 +185,9 @@
 		"vite-svg-loader": "^5.1.0",
 		"vue-eslint-parser": "^10.2.0",
 		"vue-tsc": "^2.2.12"
+	},
+	"engines": {
+		"node": ">=24.24.0",
+		"pnpm": ">=10.16.1"
 	}
 }

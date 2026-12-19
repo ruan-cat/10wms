@@ -1,6 +1,7 @@
 {
 	// 将npm的脚本显示出来 确保大家可以快速预览到npm命令，用界面点击实现项目启动、打包等行为。
 	"npm.enableRunFromFolder": true,
+	"files.eol": "\n",
 	// 设置文件关联 规定 .cursorignore 被是被为 ignore 文件
 	"files.associations": {
 		".cursorignore": "ignore"
@@ -26,51 +27,63 @@
 	// (remove this if your ESLint extension above v3.0.5)
 	"eslint.experimental.useFlatConfig": true,
 	"[vue]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[scss]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[css]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[markdown]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[skill]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[html]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[json]": {
-		"editor.defaultFormatter": "vscode.json-language-features"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[yaml]": {
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[typescript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
+		"editor.defaultFormatter": "oxc.oxc-vscode"
 	},
 	"[javascript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode",
+		"editor.defaultFormatter": "oxc.oxc-vscode",
 		"editor.quickSuggestions": {
 			"other": "on",
 			"comments": "on",
 			"strings": "on"
 		}
 	},
-	// 在项目内，我们指定格式化工具默认为 prettier
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	// Disable the default formatter, use eslint instead
-	// 与antfu不同的是，我们使用prettier作为格式化工具。
-	"prettier.enable": true,
+	"editor.defaultFormatter": "oxc.oxc-vscode",
+	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "file",
+	"oxc.enable.oxfmt": true,
+	"oxc.enable.oxlint": false,
+	"prettier.enable": false,
+	"rumdl.enable": true,
+	"rumdl.lint.run": "onSave",
+	"rumdl.fixOnSave": false,
 	// 不考虑立刻格式化 避免出现冲突
 	"editor.formatOnType": false,
 	// 复制粘贴进来的内容 有时候需要维持其本身的格式 故不考虑立刻格式化
 	"editor.formatOnPaste": false,
-	// 保存时 格式化
-	"editor.formatOnSave": true,
-	// 不提供自动保存的功能 避免出现操作误导 必须清晰指出当前文件被修改了
-	"files.autoSave": "off",
-	// "editor.defaultFormatter": "dbaeumer.vscode-eslint",
 	// Auto fix
 	"editor.codeActionsOnSave": {
 		"source.fixAll.eslint": "explicit",
+		"source.fixAll.rumdl": "explicit",
 		"source.organizeImports": "never"
 	},
-	/** 
+	/**
     - https://www.cnblogs.com/sq800/p/17484485.html
   */
 	"eslint.format.enable": true,
@@ -181,6 +194,7 @@
 	"explorer.fileNesting.enabled": true,
 	"explorer.fileNesting.patterns": {
 		// 折叠 AI大模型记忆文件
-		"CLAUDE.md": "GEMINI.md,AGENTS.md"
+		"CLAUDE.md": "GEMINI.md,AGENTS.md",
+		"package.json": ".oxfmtrc.json,.rumdl.toml"
 	}
 }

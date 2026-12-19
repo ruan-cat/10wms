@@ -12,9 +12,9 @@ export default {
 	 * @see https://juejin.cn/post/7381372081915166739#heading-8
 	 * @see https://fabric.modyqyw.top/zh-Hans/guide/git/commitlint.html#%E6%95%B4%E5%90%88-simple-git-hooks
 	 */
-	"pre-commit": "pnpm exec lint-staged",
+	"pre-commit": "pnpm exec lint-staged --concurrent false --config ./lint-staged.config.mjs",
 	// 仅当项目已有有效 commitlint 配置时启用：
-	"commit-msg": "pnpm exec commitlint --edit ${1}",
+	"commit-msg": 'pnpm exec commitlint --edit "${1}"',
 
 	/**
 	 * [可选，默认关闭] post-commit：只恢复本次提交里「内容相同、仅行尾不同」的文件。

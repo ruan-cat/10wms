@@ -42,6 +42,8 @@ autoInstallPeers: false
 linkWorkspacePackages: deep
 publicHoistPattern:
   - "*vue*"
+  # pnpm 12：VS Code rumdl 扩展从根 node_modules/@rumdl/cli-<平台> 发现二进制。
+  - "@rumdl/cli-*"
 ignoreWorkspaceRootCheck: true
 
 minimumReleaseAgeExclude:

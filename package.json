@@ -1,26 +1,22 @@
 {
 	"name": "@ruan-cat-10wms/root",
-	"private": true,
 	"version": "0.0.0",
+	"private": true,
+	"description": "阮喵喵10wms项目的monorepo根目录。用来实现一个后台项目的升级改造。",
+	"license": "ISC",
 	"author": {
 		"name": "ruan-cat",
 		"email": "1219043956@qq.com",
 		"url": "https://github.com/ruan-cat"
 	},
-	"license": "ISC",
-	"description": "阮喵喵10wms项目的monorepo根目录。用来实现一个后台项目的升级改造。",
-	"main": "index.js",
 	"type": "module",
-	"packageManager": "pnpm@12.4.1",
-	"engines": {
-		"node": ">=24.24.0"
-	},
+	"main": "index.js",
 	"scripts": {
 		"up-taze": "pnpm -w up @ruan-cat/taze-config -L && npx taze -r",
 		"build": "pnpm -r --filter '!./examples/**' run build",
 		"deploy-vercel": "turbo do-deploy-vercel",
 		"test": "vitest --ui --watch --api.port=4000",
-		"format": "prettier --experimental-cli --write --no-parallel '**/*.{js,jsx,ts,tsx,mts,json,css,scss,md,yml,yaml,html}'",
+		"format": "rumdl fmt --no-cache . && oxfmt --write .",
 		"prepare": "simple-git-hooks",
 		"changeset:add": "changeset add",
 		"changeset:version": "changeset version && changeset tag",
@@ -35,17 +31,19 @@
 		"changeset:publish": "changeset publish",
 		"turbo:publish": "turbo do-publish",
 		"up-ruan-cat": "pnpm -w up '@ruan-cat/*@latest' && pnpm -r up '@ruan-cat/*@latest'",
-		"format:*": "prettier --experimental-cli --write --no-parallel . --ignore-path ./.config/.prettierignore --ignore-path .gitignore",
+		"format:*": "pnpm run format",
 		"do-deploy-vercel": "vercel-deploy-tool deploy",
 		"migration:check-deps": "tsx scripts/migration/check-dependencies.ts",
 		"migration:transform": "tsx scripts/migration/transform-code.ts",
 		"migration:track": "tsx scripts/migration/track-progress.ts"
 	},
+	"dependencies": {
+		"@dotenvx/dotenvx": "^1.51.2"
+	},
 	"devDependencies": {
 		"@antfu/eslint-config": "^4.19.0",
 		"@changesets/cli": "^2.29.8",
 		"@commitlint/cli": "^21.2.1",
-		"@prettier/plugin-oxc": "^0.1.3",
 		"@ruan-cat/commitlint-config": "5.2.1",
 		"@ruan-cat/domains": "^1.7.0",
 		"@ruan-cat/generate-code-workspace": "^0.7.2",
@@ -69,16 +67,15 @@
 		"eslint": "^9.39.2",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-config-turbo": "^2.7.2",
-		"eslint-plugin-prettier": "^5.5.4",
 		"fast-check": "^4.5.2",
 		"js-yaml": "^4.1.1",
 		"lint-staged": "^15.5.2",
 		"lodash-es": "^4.17.22",
 		"only-allow": "^1.2.2",
+		"oxfmt": "0.82.0",
 		"pkg-types": "^2.3.0",
-		"prettier": "^3.7.4",
-		"prettier-plugin-lint-md": "1.0.1",
 		"rimraf": "^6.1.2",
+		"rumdl": "0.4.1",
 		"simple-git-hooks": "^2.13.1",
 		"taze": "^19.9.2",
 		"tsx": "^4.21.0",
@@ -94,7 +91,8 @@
 		"vue": "^3.5.26",
 		"vue-tsc": "^2.2.12"
 	},
-	"dependencies": {
-		"@dotenvx/dotenvx": "^1.51.2"
-	}
+	"engines": {
+		"node": ">=24.24.0"
+	},
+	"packageManager": "pnpm@12.4.1"
 }

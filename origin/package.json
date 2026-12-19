@@ -1,18 +1,20 @@
 {
 	"name": "@ruan-cat-10wms/wms-frontend-origin",
 	"version": "0.6.0",
-	"type": "module",
 	"description": "01星球大项目-10WMS项目。这里是WMS系统后台前端代码。",
-	"engines": {
-		"node": ">=24.24.0"
+	"author": {
+		"name": "ruan-cat",
+		"email": "1219043956@qq.com",
+		"url": "https://github.com/ruan-cat"
 	},
+	"type": "module",
 	"scripts": {
 		"dev": "turbo vite:dev",
 		"build": "turbo do-build",
 		"deploy": "tsx ./scripts/deploy.ts --env-path=.env.production",
 		"preview": "vite preview",
 		"test": "vitest --ui --watch --api.port=4000",
-		"format": "prettier --experimental-cli --config=../prettier.config.js --ignore-path ../.gitignore --write .",
+		"format": "pnpm -w exec rumdl fmt --no-cache -- ./origin && pnpm -w exec oxfmt --write ./origin",
 		"docs:dev": "turbo do-docs-dev",
 		"docs:build": "turbo do-docs-build",
 		"git:fetch": "git fetch -p",
@@ -84,12 +86,9 @@
 		"eslint": "^9.39.2",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-format": "^1.1.0",
-		"eslint-plugin-prettier": "^5.5.4",
 		"jsdom": "^26.1.0",
 		"pinia-plugin-persistedstate": "^4.7.1",
 		"postcss": "^8.5.6",
-		"prettier": "^3.7.4",
-		"prettier-plugin-lint-md": "1.0.1",
 		"sass-embedded": "^1.97.1",
 		"tsx": "^4.21.0",
 		"turbo": "^2.7.2",
@@ -113,9 +112,7 @@
 		"vitepress-demo-plugin": "^1.5.1",
 		"vitest": "^3.2.4"
 	},
-	"author": {
-		"name": "ruan-cat",
-		"email": "1219043956@qq.com",
-		"url": "https://github.com/ruan-cat"
+	"engines": {
+		"node": ">=24.24.0"
 	}
 }

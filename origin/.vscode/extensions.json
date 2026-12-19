@@ -2,8 +2,10 @@
 	"recommendations": [
 		// vue3的 .vue SFCs 的 LSP 语言支持服务
 		"Vue.volar",
-		// 使用 prettier 实现格式化
-		"esbenp.prettier-vscode",
+		// 使用 Oxfmt 实现格式化
+		"oxc.oxc-vscode",
+		// Markdown 中英文与数字间距
+		"rvben.rumdl",
 		// 使用 eslint 实现代码检查
 		"dbaeumer.vscode-eslint",
 		// 使用 gitlens 插件 实现git代码管理
@@ -34,6 +36,7 @@
 		"Vue.vscode-typescript-vue-plugin",
 		// 不使用 cSpell 插件，该插件提出了太多没必要的语言拼写错误 干扰了大多数人的开发
 		// 故不推荐该插件
-		"streetsidesoftware.code-spell-checker"
+		"streetsidesoftware.code-spell-checker",
+		"esbenp.prettier-vscode"
 	]
 }

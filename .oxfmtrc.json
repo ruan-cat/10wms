@@ -1,0 +1,46 @@
+{
+	"printWidth": 120,
+	"useTabs": true,
+	"tabWidth": 2,
+	"jsxSingleQuote": true,
+	"singleQuote": false,
+	"semi": true,
+	"proseWrap": "preserve",
+	"sortPackageJson": { "sortScripts": false },
+	"endOfLine": "lf",
+	"ignorePatterns": [
+		"pnpm-lock.yaml",
+		"**/node_modules/**",
+		"**/dist/**",
+		"**/dist-ssr/**",
+		"**/.vitepress/dist/**",
+		"**/.vitepress/cache/**",
+		"**/.turbo/**",
+		"**/.vercel/**",
+		"**/.cache/**",
+		"**/.temp/**",
+		"**/auto-imports.d.ts",
+		"**/typed-router.d.ts",
+		"**/components.d.ts",
+		"**/components-instance.d.ts",
+		"examples/**",
+		"main/public/wasm/**",
+		"origin/src/assets/loginIcon/**",
+		"**/iconfont/**"
+	],
+	"insertFinalNewline": true,
+	"overrides": [
+		{
+			"files": ["**/*.md", "**/*.markdown"],
+			"options": {
+				"embeddedLanguageFormatting": "off"
+			}
+		},
+		{
+			"files": [".vscode/*.json"],
+			"options": {
+				"trailingComma": "none"
+			}
+		}
+	]
+}

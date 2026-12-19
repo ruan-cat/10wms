@@ -6,5 +6,5 @@
 
 PATH="/usr/local/bin:$PATH"
 
-# Perform lint check on files in the staging area through .lintstagedrc configuration
-pnpm exec lint-staged
+# Perform lint check on files in the staging area through root lint-staged config
+pnpm exec lint-staged --concurrent false --config ./lint-staged.config.mjs

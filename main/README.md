@@ -8,7 +8,7 @@
 
 ## 阅读项目改造路线图
 
-本模板会被针对性的做出适应性改造。[点此阅读](./roadmap.md)改造计划。
+本模板会被针对性的做出适应性改造。[点此阅读](./roadmap.md) 改造计划。
 
 ## 简介
 
@@ -179,7 +179,7 @@ docker run -dp 8080:80  --name pure-admin vue-pure-admin
 2. 创建自己的分支: `git checkout -b feat/xxxx`
 3. 提交您的修改: `git commit -am 'feat(function): add xxxxx'`
 4. 推送您的分支: `git push origin feat/xxxx`
-5. 提交`pull request`
+5. 提交 `pull request`
 
 ## 特别代码贡献
 

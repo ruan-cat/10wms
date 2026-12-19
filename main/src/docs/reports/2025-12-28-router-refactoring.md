@@ -163,7 +163,7 @@ const modules: Record<string, any> = {
 更新文件：
 
 - `.kiro/specs/origin-to-pure-admin-migration/design.md`
-  - 新增"Router Management Strategy"章节
+  - 新增 "Router Management Strategy" 章节
   - 说明路由分层管理方案
 
 - `.kiro/specs/origin-to-pure-admin-migration/requirements.md`

@@ -502,7 +502,7 @@
 - [x] 24.1 迁移全局样式
   - 分析 Origin 的全局样式
   - Origin 项目样式非常简单,已被 Pure-Admin 样式系统完全覆盖
-  - 主项目已有完整的样式系统(Tailwind CSS + Element Plus + 主题系统)
+  - 主项目已有完整的样式系统 (Tailwind CSS + Element Plus + 主题系统)
   - 无需额外迁移
   - _Requirements: 5.1_
 
@@ -602,10 +602,10 @@
   - 已通过实际使用验证
 
 - [x] 26.5 优化打包配置
-  - 已启用代码分割(chunkFileNames 配置)
+  - 已启用代码分割 (chunkFileNames 配置)
   - 已启用 Tree Shaking(Vite 默认)
-  - 已配置压缩优化(VITE_COMPRESSION)
-  - 已配置 CDN 支持(VITE_CDN)
+  - 已配置压缩优化 (VITE_COMPRESSION)
+  - 已配置 CDN 支持 (VITE_CDN)
   - _Requirements: 9.3_
 
 - [x] 26.6 验证性能指标

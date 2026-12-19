@@ -289,7 +289,7 @@ export function useRouterToMenuItem(params: UseRouterToMenuItemParams) {
 		 *
 		 * 不提供循环递增条件
 		 */
-		for (let i = 0; i < routesCandel.length; ) {
+		for (let i = 0; i < routesCandel.length;) {
 			const route = routesCandel[i];
 
 			// 处理需要被直接删除掉不处理的路由
@@ -335,7 +335,7 @@ export function useRouterToMenuItem(params: UseRouterToMenuItemParams) {
 		/**
 		 * 3 将页面加入到目录对象内
 		 */
-		for (let i = 0; i < routesCandel.length; ) {
+		for (let i = 0; i < routesCandel.length;) {
 			/** 当前路由 */
 			const route = routesCandel[i];
 

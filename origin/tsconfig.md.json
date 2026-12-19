@@ -8,7 +8,7 @@
 	},
 	"include": [
 		// 匹配本项目内全部的md文件
-		"**/*.md",
+		"**/*.md"
 	],
 	"exclude": [],
 	/**
@@ -19,8 +19,6 @@
 		声明全部md文件至此vue编译选项
 	*/
 	"vueCompilerOptions": {
-		"vitePressExtensions": [
-			".md"
-		],
-	},
+		"vitePressExtensions": [".md"]
+	}
 }

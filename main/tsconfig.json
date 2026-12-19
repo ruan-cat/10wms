@@ -1,65 +1,47 @@
 {
-  "compilerOptions": {
-    // === 2026-09-05 tsserver memory downgrade (PLAN v2 Task D Batch 3) ===
-    "incremental": true,
-    "tsBuildInfoFile": "./node_modules/.cache/tsconfig.tsbuildinfo",
-    "target": "ESNext",
-    "module": "ESNext",
-    "moduleResolution": "bundler",
-    "strict": false,
-    "strictFunctionTypes": false,
-    "noImplicitThis": true,
-    "jsx": "preserve",
-    "importHelpers": true,
-    "experimentalDecorators": true,
-    "skipLibCheck": true,
-    "esModuleInterop": true,
-    "isolatedModules": true,
-    "allowSyntheticDefaultImports": true,
-    "forceConsistentCasingInFileNames": true,
-    "sourceMap": true,
-    "baseUrl": ".",
-    "allowJs": false,
-    "resolveJsonModule": true,
-    "lib": [
-      "ESNext",
-      "DOM"
-    ],
-    "paths": {
-      "@/*": [
-        "src/*"
-      ],
-      "@build/*": [
-        "build/*"
-      ]
-    },
-    "types": [
-      "node",
-      "vite/client",
-      "element-plus/global",
-      "@pureadmin/table/volar",
-      "unplugin-icons/types/vue",
-      "@pureadmin/descriptions/volar",
-      // 保证自动导入插件提供了充足的类型
-      "unplugin-auto-import",
-      /**
+	"compilerOptions": {
+		// === 2026-09-05 tsserver memory downgrade (PLAN v2 Task D Batch 3) ===
+		"incremental": true,
+		"tsBuildInfoFile": "./node_modules/.cache/tsconfig.tsbuildinfo",
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"strict": false,
+		"strictFunctionTypes": false,
+		"noImplicitThis": true,
+		"jsx": "preserve",
+		"importHelpers": true,
+		"experimentalDecorators": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"isolatedModules": true,
+		"allowSyntheticDefaultImports": true,
+		"forceConsistentCasingInFileNames": true,
+		"sourceMap": true,
+		"baseUrl": ".",
+		"allowJs": false,
+		"resolveJsonModule": true,
+		"lib": ["ESNext", "DOM"],
+		"paths": {
+			"@/*": ["src/*"],
+			"@build/*": ["build/*"]
+		},
+		"types": [
+			"node",
+			"vite/client",
+			"element-plus/global",
+			"@pureadmin/table/volar",
+			"unplugin-icons/types/vue",
+			"@pureadmin/descriptions/volar",
+			// 保证自动导入插件提供了充足的类型
+			"unplugin-auto-import",
+			/**
         自动化路由插件 准备类型识别
         https://uvr.esm.is/introduction.html#setup
       */
-      "unplugin-vue-router/client"
-    ]
-  },
-  "include": [
-    "mock/*.ts",
-    "src/**/*.ts",
-    "src/**/*.tsx",
-    "src/**/*.vue",
-    "types/*.d.ts",
-    "vite.config.ts",
-  ],
-  "exclude": [
-    "dist",
-    "**/*.js",
-    "node_modules"
-  ]
+			"unplugin-vue-router/client"
+		]
+	},
+	"include": ["mock/*.ts", "src/**/*.ts", "src/**/*.tsx", "src/**/*.vue", "types/*.d.ts", "vite.config.ts"],
+	"exclude": ["dist", "**/*.js", "node_modules"]
 }

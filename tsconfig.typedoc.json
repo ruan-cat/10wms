@@ -6,45 +6,19 @@
 		"module": "ESNext",
 		"skipLibCheck": true,
 		"allowImportingTsExtensions": true,
-		"lib": [
-			"ES2020",
-			"DOM",
-			"DOM.Iterable"
-		],
+		"lib": ["ES2020", "DOM", "DOM.Iterable"],
 		"paths": {
-			"@/*": [
-				"src/*"
-			],
-			"components/*": [
-				"src/components/*"
-			],
-			"types/*": [
-				"src/types/*"
-			],
-			"views/*": [
-				"src/views/*"
-			],
-			"apis/*": [
-				"src/apis/*"
-			],
-			"stores/*": [
-				"src/stores/*"
-			],
-			"routers/*": [
-				"src/routers/*"
-			],
-			"utils/*": [
-				"src/utils/*"
-			],
-			"tools/*": [
-				"src/tools/*"
-			],
-			"composables/*": [
-				"src/composables/*"
-			],
-			"models/*": [
-				"src/models/*"
-			],
+			"@/*": ["src/*"],
+			"components/*": ["src/components/*"],
+			"types/*": ["src/types/*"],
+			"views/*": ["src/views/*"],
+			"apis/*": ["src/apis/*"],
+			"stores/*": ["src/stores/*"],
+			"routers/*": ["src/routers/*"],
+			"utils/*": ["src/utils/*"],
+			"tools/*": ["src/tools/*"],
+			"composables/*": ["src/composables/*"],
+			"models/*": ["src/models/*"]
 		},
 		"moduleResolution": "bundler",
 		"noUnusedLocals": false,
@@ -62,7 +36,7 @@
 		// 全部的 pinia状态存储
 		// "src/stores/**/*.ts",
 		// 全部的 类型
-		"src/types/**/*.ts",
+		"src/types/**/*.ts"
 		// 全部的 api接口
 		// "src/apis/**/*.ts",
 		// 全部的 组合式工具
@@ -80,6 +54,6 @@
 		"src/main.ts",
 		"src/routers/index.ts",
 		"src/routers/**/*.ts",
-		"src/components/**/*",
-	],
+		"src/components/**/*"
+	]
 }

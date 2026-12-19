@@ -254,4 +254,3 @@
 - 文档位置:
   - `.kiro/specs/origin-to-pure-admin-migration/route-meta-specification.md`
   - `.kiro/specs/origin-to-pure-admin-migration/route-guard-adaptation.md`
-

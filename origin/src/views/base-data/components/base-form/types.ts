@@ -126,8 +126,8 @@ interface TableProps<
 	Row = T[_BaseFormItemProps<T>["prop"]] extends Record<string, any>
 		? T[_BaseFormItemProps<T>["prop"]]
 		: Record<string, any>,
-> extends _BaseFormItemProps<T>,
-		DinamicTableFormProps<Row extends Record<string, any> ? Row : never> {}
+>
+	extends _BaseFormItemProps<T>, DinamicTableFormProps<Row extends Record<string, any> ? Row : never> {}
 
 // 创建联合类型
 /** 基础表单项 */

@@ -8,7 +8,8 @@ import { merge } from "lodash-es";
 export interface SimpleDataTableProps<
 	T extends Object,
 	Column extends SimpleDataTableColumn<T> = SimpleDataTableColumn<T>,
-> extends /* @vue-ignore */ OmitTableProps<T> {
+>
+	extends /* @vue-ignore */ OmitTableProps<T> {
 	data: T[];
 	/**
 	 * 表格列配置

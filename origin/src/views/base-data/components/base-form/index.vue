@@ -9,7 +9,7 @@ import { defineEmits, defineProps, nextTick, useTemplateRef } from "vue";
 
 /** 基础通用表单 props */
 export interface BaseFormProps<T extends Record<string, any>>
-/* @vue-ignore */
+	/* @vue-ignore */
 	extends _OmitFormProps {
 	/**
 	 * 表单对象

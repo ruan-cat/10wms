@@ -354,4 +354,3 @@ function handleSelectionChange(rows: T[]) {
 **评估人**: AI Assistant  
 **评估时间**: 2025-12-26  
 **决策**: ✅ 采用封装适配层方案
-

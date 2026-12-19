@@ -8,39 +8,39 @@
 
 ### 2.1 Main 项目（主要改造版本）
 
-|     类别     |                             技术                              |
-| :----------: | :-----------------------------------------------------------: |
-|   前端框架   |                     Vue 3 + TypeScript                        |
-|   构建工具   |                             Vite                              |
-|   UI 组件库  |                         Element Plus                          |
-|   样式方案   |                     Tailwind CSS + SCSS                       |
-|   状态管理   |                            Pinia                              |
-|    国际化    |                           vue-i18n                            |
-|   图表可视化 |                           ECharts                             |
-| UI 组件扩展  |           @pureadmin/table, @pureadmin/descriptions           |
-|   动画效果   |                        @vueuse/motion                         |
+|    类别     |                   技术                    |
+| :---------: | :---------------------------------------: |
+|  前端框架   |            Vue 3 + TypeScript             |
+|  构建工具   |                   Vite                    |
+|  UI 组件库  |               Element Plus                |
+|  样式方案   |            Tailwind CSS + SCSS            |
+|  状态管理   |                   Pinia                   |
+|   国际化    |                 vue-i18n                  |
+| 图表可视化  |                  ECharts                  |
+| UI 组件扩展 | @pureadmin/table, @pureadmin/descriptions |
+|  动画效果   |              @vueuse/motion               |
 
 ### 2.2 Origin 项目（原始版本）
 
-|     类别     |                             技术                              |
-| :----------: | :-----------------------------------------------------------: |
-|   前端框架   |                     Vue 3 + TypeScript                        |
-|   构建工具   |                             Vite                              |
-|   UI 组件库  |                         Element Plus                          |
-|   状态管理   |                    Pinia + 持久化插件                         |
-|  表单设计器  |                    @form-create/designer                      |
-|    流程图    |            @logicflow/core, @logicflow/extension              |
-|  富文本编辑  |                      @wangeditor/editor                       |
-|   文档系统   |                          VitePress                            |
+|    类别    |                 技术                  |
+| :--------: | :-----------------------------------: |
+|  前端框架  |          Vue 3 + TypeScript           |
+|  构建工具  |                 Vite                  |
+| UI 组件库  |             Element Plus              |
+|  状态管理  |          Pinia + 持久化插件           |
+| 表单设计器 |         @form-create/designer         |
+|   流程图   | @logicflow/core, @logicflow/extension |
+| 富文本编辑 |          @wangeditor/editor           |
+|  文档系统  |               VitePress               |
 
 ### 2.3 工程化工具
 
-|     类别     |                             技术                              |
-| :----------: | :-----------------------------------------------------------: |
-|   包管理器   |                       pnpm v10.16.1                           |
-|  Node 版本   |                          >=22.14.0                            |
-| Monorepo 构建|                            Turbo                              |
-|     部署     |                           Vercel                              |
+|     类别      |     技术      |
+| :-----------: | :-----------: |
+|   包管理器    | pnpm v10.16.1 |
+|   Node 版本   |   >=22.14.0   |
+| Monorepo 构建 |     Turbo     |
+|     部署      |    Vercel     |
 
 ## 3. 项目约定
 
@@ -80,19 +80,19 @@ WMS（Warehouse Management System）仓库管理系统，用于管理仓库的�
 
 ## 5. 重要约束
 
-|         约束类型         |                             说明                              |
-| :----------------------: | :-----------------------------------------------------------: |
-|        包管理器限制      |                   必须使用 pnpm 作为包管理器                  |
-|        内存配置          |   Main 项目开发环境 4GB，构建环境 8GB                         |
-|        多环境支持        |         支持 development、staging、production 环境            |
-|      依赖编译控制        |        配置了 onlyBuiltDependencies 控制编译依赖              |
+|   约束类型   |                    说明                    |
+| :----------: | :----------------------------------------: |
+| 包管理器限制 |         必须使用 pnpm 作为包管理器         |
+|   内存配置   |    Main 项目开发环境 4GB，构建环境 8GB     |
+|  多环境支持  | 支持 development、staging、production 环境 |
+| 依赖编译控制 | 配置了 onlyBuiltDependencies 控制编译依赖  |
 
 ## 6. 外部依赖
 
-|         服务/系统        |                             用途                              |
-| :----------------------: | :-----------------------------------------------------------: |
-|          Vercel          |                        项目部署平台                           |
-|       Element Plus       |                        UI 组件库                              |
-|      vue-pure-admin      |                      后台管理框架基础                         |
-|         ECharts          |                        数据可视化                             |
-|        LogicFlow         |                        流程图引擎                             |
+|   服务/系统    |       用途       |
+| :------------: | :--------------: |
+|     Vercel     |   项目部署平台   |
+|  Element Plus  |    UI 组件库     |
+| vue-pure-admin | 后台管理框架基础 |
+|    ECharts     |    数据可视化    |
+|   LogicFlow    |    流程图引擎    |

@@ -24,7 +24,7 @@ order: 10
 
 :::
 
-## `IDE`设置要求
+## `IDE` 设置要求
 
 本项目目前仅仅考虑使用 [vscode](https://code.visualstudio.com/) 来启动项目。
 
@@ -166,7 +166,7 @@ npm config set COREPACK_NPM_REGISTRY https://registry.npmmirror.com/
 
 ::: tip 为 corepack 准备镜像源
 
-具体细节可以阅读[该笔记](https://notes.ruan-cat.com/corepack/#全局配置)。
+具体细节可以阅读 [该笔记](https://notes.ruan-cat.com/corepack/#全局配置)。
 
 :::
 
@@ -194,7 +194,7 @@ npm i
 
 ::: warning 选用高性能的 pnpm 作为包管理器
 
-[点此文章](./docs/pnpm.md)专门阅读关于 pnpm 设置的内容。如果你的电脑环境适合安装 pnpm，那么你可以试试看。
+[点此文章](./docs/pnpm.md) 专门阅读关于 pnpm 设置的内容。如果你的电脑环境适合安装 pnpm，那么你可以试试看。
 
 :::
 
@@ -250,7 +250,7 @@ npm run build
 
 ## 目录结构说明
 
-请[点此链接](./docs/directory-structure-description.md)另外学习。
+请 [点此链接](./docs/directory-structure-description.md) 另外学习。
 
 ## 本项目路线图
 

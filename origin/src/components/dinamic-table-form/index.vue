@@ -20,7 +20,8 @@ import { defineProps, ref } from "vue";
 export interface DinamicTableFormProps<
 	T extends Record<string, any>,
 	Column extends SimpleDataTableColumn<T> = EditableTableColumn<T>,
-> extends /* @vue-ignore */ _OmitSimpleDataTableProps<T, Column> {
+>
+	extends /* @vue-ignore */ _OmitSimpleDataTableProps<T, Column> {
 	/**
 	 * 新行数据
 	 * @description

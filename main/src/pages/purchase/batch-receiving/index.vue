@@ -127,7 +127,11 @@ function handleDelete(row: TableData) {
 	})
 		.then(async () => {
 			try {
-				await http.requestCompat({ url: "/api/purchase/batch-receiving/delete", method: "post", data: { ids: [row.id] } });
+				await http.requestCompat({
+					url: "/api/purchase/batch-receiving/delete",
+					method: "post",
+					data: { ids: [row.id] },
+				});
 				ElMessage.success("删除成功");
 				loadData();
 			} catch (error) {

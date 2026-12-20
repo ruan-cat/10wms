@@ -12,7 +12,7 @@ export default {
 	 * @see https://juejin.cn/post/7381372081915166739#heading-8
 	 * @see https://fabric.modyqyw.top/zh-Hans/guide/git/commitlint.html#%E6%95%B4%E5%90%88-simple-git-hooks
 	 */
-	"pre-commit": "pnpm exec lint-staged --concurrent false --config ./lint-staged.config.mjs",
+	"pre-commit": "GIT_NOGLOB_PATHSPECS=1 pnpm exec lint-staged --concurrent false --config ./lint-staged.config.mjs",
 	// 仅当项目已有有效 commitlint 配置时启用：
 	"commit-msg": 'pnpm exec commitlint --edit "${1}"',
 

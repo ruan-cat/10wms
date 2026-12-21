@@ -24,5 +24,5 @@
 ## 规范和报告
 
 - Kiro 的 `.kiro/specs/<任务名>/` 只放 `requirements.md`、`design.md`、`tasks.md`。
-- 所有报告存 [main/src/docs/reports](main/src/docs/reports/)。受命编写时用 `YYYY-MM-DD-英文短横线名.md`，中文标题含日期，开头记 Agent 与模型，日志代码块标记 `log`。
+- 所有报告存 [main/src/docs/reports](main/src/docs/reports/)。受命编写时用 `YY-MMDD-英文短横线名.md`，中文标题含日期，开头记 Agent 与模型，日志代码块标记 `log`。
 - [OpenSpec](openspec/) 更新规范后执行 `openspec validate <任务名> --strict`，实施中同步维护对应的 `tasks.md`。恢复会话时复读对应规范和任务记录。

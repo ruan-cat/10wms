@@ -290,15 +290,15 @@ interface StockReportItem {
 
 **文档文件**:
 
-- `main/src/docs/reports/2025-12-28-p3-modules-migration-plan.md`
-- `main/src/docs/reports/2025-12-28-p3-modules-migration-progress.md`
-- `main/src/docs/reports/2025-12-28-p3-modules-current-status.md`
-- `main/src/docs/reports/2025-12-28-p3-modules-session-summary.md`
+- `main/src/docs/reports/25-1228-p3-modules-migration-plan.md`
+- `main/src/docs/reports/25-1228-p3-modules-migration-progress.md`
+- `main/src/docs/reports/25-1228-p3-modules-current-status.md`
+- `main/src/docs/reports/25-1228-p3-modules-session-summary.md`
 
 ### 12.2 参考文档
 
 - `.kiro/specs/origin-to-pure-admin-migration/requirements.md` - 需求文档
 - `.kiro/specs/origin-to-pure-admin-migration/design.md` - 设计文档
 - `.kiro/specs/origin-to-pure-admin-migration/tasks.md` - 任务列表
-- `main/src/docs/reports/2025-12-28-final-project-completion.md` - 项目完成报告
-- `main/src/docs/reports/2025-12-28-p2-p3-modules-migration.md` - P2/P3 模块分析
+- `main/src/docs/reports/25-1228-final-project-completion.md` - 项目完成报告
+- `main/src/docs/reports/25-1228-p2-p3-modules-migration.md` - P2/P3 模块分析

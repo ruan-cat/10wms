@@ -80,15 +80,15 @@
 
 ## 迁移报告
 
-1. **API 迁移报告**：`2025-12-28-api-migration-final-summary.md`
-2. **业务模块迁移报告**：`2025-12-28-business-module-migration-summary.md`
-3. **基础组件迁移报告**：`2025-12-28-basic-components-migration.md`
-4. **特殊组件迁移报告**：`2025-12-28-special-components-migration.md`
-5. **系统管理模块迁移报告**：`2025-12-28-system-management-migration.md`
-6. **权限系统集成报告**：`2025-12-28-permission-system-integration.md`
-7. **按钮权限控制完善报告**：`2025-12-28-button-permission-enhancement.md`
-8. **进度更新报告**：`2025-12-28-migration-progress-update.md`
-9. **项目完成总结**：`2025-12-28-migration-complete-summary.md`
+1. **API 迁移报告**：`25-1228-api-migration-final-summary.md`
+2. **业务模块迁移报告**：`25-1228-business-module-migration-summary.md`
+3. **基础组件迁移报告**：`25-1228-basic-components-migration.md`
+4. **特殊组件迁移报告**：`25-1228-special-components-migration.md`
+5. **系统管理模块迁移报告**：`25-1228-system-management-migration.md`
+6. **权限系统集成报告**：`25-1228-permission-system-integration.md`
+7. **按钮权限控制完善报告**：`25-1228-button-permission-enhancement.md`
+8. **进度更新报告**：`25-1228-migration-progress-update.md`
+9. **项目完成总结**：`25-1228-migration-complete-summary.md`
 
 ## 项目价值
 

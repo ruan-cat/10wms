@@ -112,7 +112,7 @@ main/src/router/modules/
 - ✅ 目录结构更加清晰
 - ✅ 避免开发者混淆
 
-**详细报告**：参见 `2025-12-29-views-directory-cleanup.md`
+**详细报告**：参见 `25-1229-views-directory-cleanup.md`
 
 ### 2.2 中优先级任务
 

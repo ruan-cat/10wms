@@ -212,7 +212,7 @@
 
 ## 📝 相关文档
 
-- **详细迁移报告**：`openspec/reports/2025-12-28-system-management-migration.md`
+- **详细迁移报告**：`openspec/reports/25-1228-system-management-migration.md`
 - **API 文档**：
   - `main/src/api/system/user.ts`
   - `main/src/api/system/role.ts`

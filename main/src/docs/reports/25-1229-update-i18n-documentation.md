@@ -116,7 +116,7 @@
 3. **i18n 键**：67 个业务模块 i18n 键已配置完成
 4. **验证通过**：所有文件通过类型检查，菜单显示正常
 
-详细实现报告参见：`main/src/docs/reports/2025-12-29-implement-i18n-for-business-routes.md`
+详细实现报告参见：`main/src/docs/reports/25-1229-implement-i18n-for-business-routes.md`
 
 ## 5. 文档更新清单
 

@@ -170,13 +170,13 @@ pnpm lint:prettier
 
 ### 4.1 已创建的文档
 
-1. **全面测试计划**：`2025-12-29-comprehensive-testing-plan.md`
+1. **全面测试计划**：`25-1229-comprehensive-testing-plan.md`
    - 详细的测试策略
    - 测试范围和用例
    - 测试工具和配置
    - 测试执行步骤
 
-2. **测试执行总结**：`2025-12-29-testing-execution-summary.md`（本文档）
+2. **测试执行总结**：`25-1229-testing-execution-summary.md`（本文档）
    - 测试执行情况
    - 测试结果总结
    - 后续测试建议

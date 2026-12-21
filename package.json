@@ -1,6 +1,6 @@
 {
 	"name": "@ruan-cat-10wms/root",
-	"version": "0.0.0",
+	"version": "0.0.1",
 	"private": true,
 	"description": "阮喵喵10wms项目的monorepo根目录。用来实现一个后台项目的升级改造。",
 	"license": "ISC",

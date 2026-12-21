@@ -308,15 +308,15 @@ const response = await http.request({
 
 ### 6.1 已创建的文档
 
-|     文档     |                                  路径                                  |     说明     |
-| :----------: | :--------------------------------------------------------------------: | :----------: |
-| 路由管理规范 |         openspec/changes/origin-to-pure-admin/specs/router.md          | 路由分层管理 |
-| 路由重构报告 |         main/src/docs/reports/2025-12-28-router-refactoring.md         | 路由重构详情 |
-| P2 迁移报告  |        main/src/docs/reports/2025-12-28-p2-migration-summary.md        |   P2 进度    |
-| P3 迁移报告  |        main/src/docs/reports/2025-12-28-p3-migration-summary.md        |   P3 进度    |
-| 性能优化报告 | main/src/docs/reports/2025-12-29-performance-and-style-optimization.md |  性能和样式  |
-| 代码规范报告 |       main/src/docs/reports/2025-12-29-code-standards-summary.md       |   代码规范   |
-| 最终总结报告 |      main/src/docs/reports/2025-12-29-migration-final-summary.md       |    本报告    |
+|     文档     |                                路径                                 |     说明     |
+| :----------: | :-----------------------------------------------------------------: | :----------: |
+| 路由管理规范 |        openspec/changes/origin-to-pure-admin/specs/router.md        | 路由分层管理 |
+| 路由重构报告 |         main/src/docs/reports/25-1228-router-refactoring.md         | 路由重构详情 |
+| P2 迁移报告  |        main/src/docs/reports/25-1228-p2-migration-summary.md        |   P2 进度    |
+| P3 迁移报告  |        main/src/docs/reports/25-1228-p3-migration-summary.md        |   P3 进度    |
+| 性能优化报告 | main/src/docs/reports/25-1229-performance-and-style-optimization.md |  性能和样式  |
+| 代码规范报告 |       main/src/docs/reports/25-1229-code-standards-summary.md       |   代码规范   |
+| 最终总结报告 |      main/src/docs/reports/25-1229-migration-final-summary.md       |    本报告    |
 
 ### 6.2 更新的规范文档
 

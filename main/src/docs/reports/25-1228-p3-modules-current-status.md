@@ -68,9 +68,9 @@
 
 **文件路径**:
 
-- `main/src/docs/reports/2025-12-28-p3-modules-migration-plan.md` - 迁移计划
-- `main/src/docs/reports/2025-12-28-p3-modules-migration-progress.md` - 进度报告
-- `main/src/docs/reports/2025-12-28-p3-modules-current-status.md` - 当前状态（本文档）
+- `main/src/docs/reports/25-1228-p3-modules-migration-plan.md` - 迁移计划
+- `main/src/docs/reports/25-1228-p3-modules-migration-progress.md` - 进度报告
+- `main/src/docs/reports/25-1228-p3-modules-current-status.md` - 当前状态（本文档）
 
 ## 3. 进度统计
 

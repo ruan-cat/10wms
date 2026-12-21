@@ -87,12 +87,12 @@
 
 ### 3.1 分析和规划
 
-1. **创建分析报告**：`2025-12-28-missing-pages-analysis.md`
+1. **创建分析报告**：`25-1228-missing-pages-analysis.md`
    - 详细列出所有缺失页面
    - 按模块和优先级分类
    - 统计完成率
 
-2. **制定执行计划**：`2025-12-28-complete-migration-plan.md`
+2. **制定执行计划**：`25-1228-complete-migration-plan.md`
    - 分三阶段执行（P1/P2/P3）
    - 制定时间线和里程碑
    - 风险管理和质量保证
@@ -241,6 +241,6 @@
 **报告作者**：Kiro AI Assistant  
 **相关文档**：
 
-- `2025-12-28-missing-pages-analysis.md`
-- `2025-12-28-complete-migration-plan.md`
+- `25-1228-missing-pages-analysis.md`
+- `25-1228-complete-migration-plan.md`
 - `.kiro/specs/origin-to-pure-admin-migration/tasks.md`

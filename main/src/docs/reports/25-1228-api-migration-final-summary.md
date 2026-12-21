@@ -210,8 +210,8 @@ main/src/views/sample/
 └── api-layer-migration-summary.md # API 迁移总结
 
 openspec/reports/
-├── 2025-12-28-api-migration-progress.md      # 迁移进度报告
-└── 2025-12-28-api-migration-final-summary.md # 最终总结
+├── 25-1228-api-migration-progress.md      # 迁移进度报告
+└── 25-1228-api-migration-final-summary.md # 最终总结
 ```
 
 ## 6. 使用示例

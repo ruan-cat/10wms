@@ -32,8 +32,8 @@
 
 创建和更新了以下文档：
 
-- ✅ `2025-12-28-button-permission-enhancement.md` - 按钮权限控制完善报告
-- ✅ 更新了 `2025-12-28-final-migration-summary.md` - 添加权限点统计
+- ✅ `25-1228-button-permission-enhancement.md` - 按钮权限控制完善报告
+- ✅ 更新了 `25-1228-final-migration-summary.md` - 添加权限点统计
 - ✅ 更新了 `.kiro/specs/origin-to-pure-admin-migration/tasks.md` - 标记任务完成
 
 ## 2. 技术实现
